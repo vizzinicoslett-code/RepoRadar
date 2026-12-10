@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:07:06.902Z",
+  "updatedAt": "2026-12-10T22:50:43.798Z",
   "retentionDays": 35,
   "repositories": {
     "70148": {
@@ -84,15 +84,6 @@
         {
           "capturedAt": "2026-12-05T20:32:42.711Z",
           "stars": 1239
-        }
-      ]
-    },
-    "1957456": {
-      "fullName": "Dolibarr/dolibarr",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 7832
         }
       ]
     },
@@ -193,14 +184,6 @@
     "5108051": {
       "fullName": "opencv/opencv",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 91458
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 91471
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 91472
@@ -464,6 +447,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 91947
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 91977
         }
       ]
     },
@@ -515,14 +502,6 @@
     "7716883": {
       "fullName": "ankidroid/Anki-Android",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 12171
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 12176
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 12177
@@ -786,6 +765,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 12430
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 12437
         }
       ]
     },
@@ -810,14 +793,6 @@
     "8424040": {
       "fullName": "processing/p5.js",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 24305
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 24308
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 24309
@@ -1081,6 +1056,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 24514
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 24520
         }
       ]
     },
@@ -1096,14 +1075,6 @@
     "9746477": {
       "fullName": "sonic-pi-net/sonic-pi",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 12249
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 12249
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 12249
@@ -1367,6 +1338,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 12318
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 12323
         }
       ]
     },
@@ -1397,15 +1372,6 @@
         }
       ]
     },
-    "12499251": {
-      "fullName": "checkstyle/checkstyle",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 9627
-        }
-      ]
-    },
     "12888993": {
       "fullName": "home-assistant/core",
       "snapshots": [
@@ -1418,14 +1384,6 @@
     "13491895": {
       "fullName": "EbookFoundation/free-programming-books",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 400889
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 400977
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 401015
@@ -1689,6 +1647,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 403561
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 403601
         }
       ]
     },
@@ -1713,14 +1675,6 @@
     "14440270": {
       "fullName": "getify/You-Dont-Know-JS",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 184844
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 184847
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 184842
@@ -1967,6 +1921,15 @@
         }
       ]
     },
+    "20128178": {
+      "fullName": "voku/portable-utf8",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 518
+        }
+      ]
+    },
     "20920616": {
       "fullName": "OCA/l10n-spain",
       "snapshots": [
@@ -2015,14 +1978,6 @@
     "24217298": {
       "fullName": "logisim-evolution/logisim-evolution",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 7896
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 7905
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 7904
@@ -2286,6 +2241,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 8018
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 8019
         }
       ]
     },
@@ -2310,14 +2269,6 @@
     "26193547": {
       "fullName": "rust-lang/crates.io-index",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 757
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 757
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 757
@@ -2368,12 +2319,12 @@
         }
       ]
     },
-    "26884725": {
-      "fullName": "OrchardCMS/OrchardCore",
+    "27594187": {
+      "fullName": "ad-freiburg/qlever",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 8222
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 961
         }
       ]
     },
@@ -2389,14 +2340,6 @@
     "28457823": {
       "fullName": "freeCodeCamp/freeCodeCamp",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 458564
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 458606
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 458628
@@ -2660,6 +2603,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 460126
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 460146
         }
       ]
     },
@@ -2675,14 +2622,6 @@
     "28681142": {
       "fullName": "CTFd/CTFd",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 6898
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 6898
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 6899
@@ -2898,6 +2837,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6945
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6946
         }
       ]
     },
@@ -2922,14 +2865,6 @@
     "30907774": {
       "fullName": "spmallick/learnopencv",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 23232
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 23232
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 23233
@@ -3193,6 +3128,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 23283
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 23283
         }
       ]
     },
@@ -3222,6 +3161,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 18753
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 18751
         }
       ]
     },
@@ -3240,6 +3183,15 @@
         {
           "capturedAt": "2026-11-18T07:32:32.649Z",
           "stars": 1320
+        }
+      ]
+    },
+    "36930672": {
+      "fullName": "ColinIanKing/stress-ng",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 2841
         }
       ]
     },
@@ -3283,10 +3235,6 @@
       "fullName": "esbmc/esbmc",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 542
-        },
-        {
           "capturedAt": "2026-12-06T07:38:30.551Z",
           "stars": 555
         }
@@ -3319,26 +3267,9 @@
         }
       ]
     },
-    "40499714": {
-      "fullName": "gentoo/gentoo",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 2482
-        }
-      ]
-    },
     "40687563": {
       "fullName": "oppia/oppia",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 6974
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 6976
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 6977
@@ -3602,6 +3533,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 7031
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 7035
         }
       ]
     },
@@ -3673,15 +3608,6 @@
         {
           "capturedAt": "2026-11-14T22:27:51.019Z",
           "stars": 30640
-        }
-      ]
-    },
-    "44125268": {
-      "fullName": "JasperFx/marten",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 3470
         }
       ]
     },
@@ -3766,15 +3692,6 @@
         }
       ]
     },
-    "50626524": {
-      "fullName": "blotcms/blot",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 1984
-        }
-      ]
-    },
     "52855516": {
       "fullName": "Homebrew/homebrew-core",
       "snapshots": [
@@ -3849,14 +3766,6 @@
     "58374888": {
       "fullName": "wkentaro/labelme",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 16283
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 16288
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 16289
@@ -4101,14 +4010,6 @@
     "63476337": {
       "fullName": "TheAlgorithms/Python",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 225886
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 225902
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 225915
@@ -4372,6 +4273,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 226734
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 226744
         }
       ]
     },
@@ -4429,15 +4334,6 @@
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 675
-        }
-      ]
-    },
-    "66967003": {
-      "fullName": "openbsd/ports",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 582
         }
       ]
     },
@@ -4507,14 +4403,6 @@
     "71583602": {
       "fullName": "Developer-Y/cs-video-courses",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 84560
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 84580
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 84601
@@ -4778,20 +4666,16 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 85159
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 85157
         }
       ]
     },
     "73328905": {
       "fullName": "pytorch/vision",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 17986
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 17987
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 17988
@@ -5055,6 +4939,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 18064
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 18065
         }
       ]
     },
@@ -5143,17 +5031,18 @@
         }
       ]
     },
+    "90506918": {
+      "fullName": "NVIDIA/cudf",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 9825
+        }
+      ]
+    },
     "90796663": {
       "fullName": "puppeteer/puppeteer",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 95804
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 95807
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 95806
@@ -5417,6 +5306,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 95954
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 95963
         }
       ]
     },
@@ -5432,14 +5325,6 @@
     "94498635": {
       "fullName": "carbon-app/carbon",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 36135
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 36135
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 36137
@@ -5703,6 +5588,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 36163
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 36162
         }
       ]
     },
@@ -5783,6 +5672,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6550
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6560
         }
       ]
     },
@@ -5825,14 +5718,6 @@
     "112507086": {
       "fullName": "Chalarangelo/30-seconds-of-code",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 129405
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 129416
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 129430
@@ -6096,6 +5981,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 129713
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 129718
         }
       ]
     },
@@ -6329,14 +6218,6 @@
     "139156354": {
       "fullName": "cvat-ai/cvat",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 17074
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 17078
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 17083
@@ -6600,6 +6481,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 17274
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 17278
         }
       ]
     },
@@ -6631,15 +6516,6 @@
         {
           "capturedAt": "2026-11-29T07:31:50.166Z",
           "stars": 537
-        }
-      ]
-    },
-    "145688703": {
-      "fullName": "Studiosity/grover",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 1085
         }
       ]
     },
@@ -6695,14 +6571,6 @@
     "157509583": {
       "fullName": "mahmoud/awesome-python-applications",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 18138
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 18141
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 18141
@@ -6834,14 +6702,6 @@
     "164140756": {
       "fullName": "files-community/Files",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 46501
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 46511
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 46516
@@ -7105,6 +6965,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 47115
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 47146
         }
       ]
     },
@@ -7191,14 +7055,6 @@
     "191820100": {
       "fullName": "google-ai-edge/mediapipe",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 37557
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 37565
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 37573
@@ -7462,20 +7318,16 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 38087
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 38101
         }
       ]
     },
     "192640529": {
       "fullName": "HumanSignal/label-studio",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 28633
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 28638
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 28641
@@ -7739,6 +7591,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 28844
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 28845
         }
       ]
     },
@@ -7814,14 +7670,6 @@
     "203587744": {
       "fullName": "hoppscotch/hoppscotch",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 80752
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 80757
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 80763
@@ -8085,20 +7933,16 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 81082
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 81088
         }
       ]
     },
     "204086862": {
       "fullName": "streamlit/streamlit",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 46250
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 46253
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 46241
@@ -8362,6 +8206,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 46708
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 46720
         }
       ]
     },
@@ -8510,14 +8358,6 @@
     "250213286": {
       "fullName": "huggingface/datasets",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 22116
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 22117
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 22119
@@ -8781,6 +8621,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 22232
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 22234
         }
       ]
     },
@@ -8832,14 +8676,6 @@
     "264818686": {
       "fullName": "ultralytics/yolov5",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 58251
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 58255
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 58254
@@ -9103,6 +8939,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 58374
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 58376
         }
       ]
     },
@@ -9181,26 +9021,9 @@
         }
       ]
     },
-    "298640027": {
-      "fullName": "microsoft/playwright-java",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 1568
-        }
-      ]
-    },
     "300996055": {
       "fullName": "lucidrains/vit-pytorch",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 25559
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 25561
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 25562
@@ -9464,6 +9287,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 25595
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 25595
         }
       ]
     },
@@ -9524,14 +9351,6 @@
     "311525798": {
       "fullName": "microsoft/Web-Dev-For-Beginners",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 97099
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 97112
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 97116
@@ -9795,6 +9614,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 97292
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 97308
         }
       ]
     },
@@ -9855,14 +9678,6 @@
     "343965132": {
       "fullName": "microsoft/ML-For-Beginners",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 92005
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 92020
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 92029
@@ -10126,20 +9941,16 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 92710
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 92730
         }
       ]
     },
     "344190478": {
       "fullName": "microsoft/AI-For-Beginners",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 70579
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 70591
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 70594
@@ -10403,6 +10214,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 71707
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 71723
         }
       ]
     },
@@ -10510,14 +10325,6 @@
     "384520418": {
       "fullName": "MaaAssistantArknights/MaaAssistantArknights",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 24328
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 24353
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 24362
@@ -10781,6 +10588,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 25030
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 25043
         }
       ]
     },
@@ -11171,10 +10982,6 @@
       "fullName": "PKM-er/awesome-obsidian-zh",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 779
-        },
-        {
           "capturedAt": "2026-11-07T06:02:06.634Z",
           "stars": 780
         },
@@ -11216,14 +11023,6 @@
     "535360445": {
       "fullName": "ultralytics/ultralytics",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 63140
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 63161
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 63175
@@ -11487,20 +11286,16 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 64146
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 64168
         }
       ]
     },
     "542284380": {
       "fullName": "usebruno/bruno",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 48180
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 48206
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 48226
@@ -11764,6 +11559,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 48815
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 48832
         }
       ]
     },
@@ -11810,14 +11609,6 @@
     "552661142": {
       "fullName": "langchain-ai/langchain",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 149051
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 149095
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 149104
@@ -12081,6 +11872,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 150594
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 150620
         }
       ]
     },
@@ -12165,14 +11960,6 @@
     "561730219": {
       "fullName": "krahets/hello-algo",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 131945
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 131963
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 131975
@@ -12436,6 +12223,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 133232
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 133253
         }
       ]
     },
@@ -12455,14 +12246,6 @@
     "571613891": {
       "fullName": "roboflow/supervision",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 51492
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 51502
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 51516
@@ -12726,6 +12509,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 51982
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 51994
         }
       ]
     },
@@ -12794,14 +12581,6 @@
     "599320067": {
       "fullName": "langflow-ai/langflow",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 156341
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 156364
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 156373
@@ -13065,6 +12844,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 157186
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 157216
         }
       ]
     },
@@ -13249,14 +13032,6 @@
     "626805178": {
       "fullName": "langgenius/dify",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 160439
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 160474
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 160513
@@ -13520,6 +13295,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 162743
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 162792
         }
       ]
     },
@@ -13538,6 +13317,15 @@
         {
           "capturedAt": "2026-11-11T06:27:30.739Z",
           "stars": 717
+        }
+      ]
+    },
+    "633546245": {
+      "fullName": "rsxdalv/TTS-WebUI",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 3327
         }
       ]
     },
@@ -13589,10 +13377,6 @@
     "663217931": {
       "fullName": "zloi-user/hideip.me",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 512
-        },
         {
           "capturedAt": "2026-11-11T06:27:30.739Z",
           "stars": 514
@@ -13666,14 +13450,6 @@
     "663900193": {
       "fullName": "sxyazi/yazi",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 43232
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 43245
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 43254
@@ -13937,6 +13713,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 44030
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 44053
         }
       ]
     },
@@ -14238,15 +14018,6 @@
         }
       ]
     },
-    "728215964": {
-      "fullName": "Kedreamix/Awesome-Talking-Head-Synthesis",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 1566
-        }
-      ]
-    },
     "728320777": {
       "fullName": "naymspace/backpex",
       "snapshots": [
@@ -14385,14 +14156,6 @@
     "771302083": {
       "fullName": "OpenHands/OpenHands",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 92687
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 92736
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 92779
@@ -14656,6 +14419,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 95253
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 95312
         }
       ]
     },
@@ -14693,14 +14460,6 @@
     "787076358": {
       "fullName": "firecrawl/firecrawl",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 198734
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 198929
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 199030
@@ -14964,6 +14723,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 218722
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 219020
         }
       ]
     },
@@ -14988,14 +14751,6 @@
     "793375104": {
       "fullName": "Shubhamsaboo/awesome-llm-apps",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 143919
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 143966
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 143990
@@ -15259,6 +15014,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 147481
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 147563
         }
       ]
     },
@@ -15317,14 +15076,6 @@
     "817326197": {
       "fullName": "screenpipe/screenpipe",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 22244
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 22244
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 22246
@@ -15588,6 +15339,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 22722
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 22727
         }
       ]
     },
@@ -15769,6 +15524,15 @@
         }
       ]
     },
+    "851997597": {
+      "fullName": "google-ai-edge/LiteRT",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 3662
+        }
+      ]
+    },
     "863069155": {
       "fullName": "relaticle/relaticle",
       "snapshots": [
@@ -15924,10 +15688,6 @@
       "fullName": "rcourtman/Pulse",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 7033
-        },
-        {
           "capturedAt": "2026-11-16T22:06:47.517Z",
           "stars": 7122
         }
@@ -15945,14 +15705,6 @@
     "937253475": {
       "fullName": "anthropics/claude-code",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 154578
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 154655
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 154708
@@ -16216,15 +15968,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 158705
-        }
-      ]
-    },
-    "940915913": {
-      "fullName": "TheRealSavi/iOpenPod",
-      "snapshots": [
+        },
         {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 505
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 158856
         }
       ]
     },
@@ -16240,14 +15987,6 @@
     "943398999": {
       "fullName": "x1xhlol/system-prompts-and-models-of-ai-tools",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 144482
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 144498
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 144509
@@ -16363,10 +16102,6 @@
     "959682770": {
       "fullName": "antiwork/gumroad",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 10096
-        },
         {
           "capturedAt": "2026-11-08T13:28:25.961Z",
           "stars": 10115
@@ -16638,14 +16373,6 @@
       "fullName": "anomalyco/opencode",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 224653
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 224777
-        },
-        {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 224872
         },
@@ -16908,6 +16635,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 232093
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 232309
         }
       ]
     },
@@ -17023,15 +16754,6 @@
         }
       ]
     },
-    "1017945204": {
-      "fullName": "noctalia-dev/noctalia",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 11844
-        }
-      ]
-    },
     "1018687398": {
       "fullName": "SemiAnalysisAI/InferenceX",
       "snapshots": [
@@ -17075,14 +16797,6 @@
     "1024554267": {
       "fullName": "NousResearch/hermes-agent",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 260669
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 260830
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 260970
@@ -17346,6 +17060,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 269714
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 270183
         }
       ]
     },
@@ -17486,6 +17204,15 @@
         }
       ]
     },
+    "1048068299": {
+      "fullName": "serenedb/serenedb",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 1132
+        }
+      ]
+    },
     "1054512829": {
       "fullName": "vllm-project/vllm-omni",
       "snapshots": [
@@ -17498,14 +17225,6 @@
     "1061953414": {
       "fullName": "anthropics/skills",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 187506
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 187701
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 187866
@@ -17769,6 +17488,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 206425
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 206735
         }
       ]
     },
@@ -17784,14 +17507,6 @@
     "1073224795": {
       "fullName": "obra/superpowers",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 312584
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 312931
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 313163
@@ -18055,6 +17770,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 335551
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 335980
         }
       ]
     },
@@ -18070,14 +17789,6 @@
     "1075372545": {
       "fullName": "msitarzewski/agency-agents",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 166601
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 166718
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 166797
@@ -18341,6 +18052,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 173906
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 174057
         }
       ]
     },
@@ -18395,15 +18110,6 @@
         {
           "capturedAt": "2026-11-14T06:28:11.326Z",
           "stars": 688
-        }
-      ]
-    },
-    "1089029904": {
-      "fullName": "ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 505
         }
       ]
     },
@@ -18891,14 +18597,6 @@
       "fullName": "sickn33/agentic-awesome-skills",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 49170
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 49213
-        },
-        {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 49233
         },
@@ -19161,6 +18859,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 51251
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 51307
         }
       ]
     },
@@ -19177,10 +18879,6 @@
       "fullName": "lklynet/aurral",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 1893
-        },
-        {
           "capturedAt": "2026-11-12T19:57:02.221Z",
           "stars": 1942
         }
@@ -19189,14 +18887,6 @@
     "1136590548": {
       "fullName": "affaan-m/ECC",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 297409
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 297766
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 298020
@@ -19460,6 +19150,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 320320
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 320858
         }
       ]
     },
@@ -19484,14 +19178,6 @@
     "1139971460": {
       "fullName": "rtk-ai/rtk",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 85591
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 85644
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 85686
@@ -19755,6 +19441,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 89326
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 89427
         }
       ]
     },
@@ -19764,15 +19454,6 @@
         {
           "capturedAt": "2026-11-11T06:27:30.739Z",
           "stars": 67262
-        }
-      ]
-    },
-    "1141469144": {
-      "fullName": "CoWork-OS/CoWork-OS",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 533
         }
       ]
     },
@@ -19826,14 +19507,6 @@
     "1148788086": {
       "fullName": "mattpocock/skills",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 313718
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 314933
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 315706
@@ -20097,6 +19770,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 343716
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 344400
         }
       ]
     },
@@ -20112,14 +19789,6 @@
     "1153130349": {
       "fullName": "pingdotgg/t3code",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 46975
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 48059
-        },
         {
           "capturedAt": "2026-11-07T21:53:14.980Z",
           "stars": 51130
@@ -20289,15 +19958,6 @@
         }
       ]
     },
-    "1157543432": {
-      "fullName": "opencrabs/opencrabs",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 1025
-        }
-      ]
-    },
     "1159323006": {
       "fullName": "tomasz-tomczyk/crit",
       "snapshots": [
@@ -20355,14 +20015,6 @@
     "1166102148": {
       "fullName": "DeusData/codebase-memory-mcp",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 48142
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 48167
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 48189
@@ -20626,6 +20278,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 49868
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 49891
         }
       ]
     },
@@ -20671,15 +20327,6 @@
         {
           "capturedAt": "2026-11-26T08:23:25.032Z",
           "stars": 16969
-        }
-      ]
-    },
-    "1167686439": {
-      "fullName": "fasouto/termaid",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 571
         }
       ]
     },
@@ -20899,6 +20546,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 143127
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 143404
         }
       ]
     },
@@ -20941,10 +20592,6 @@
     "1183888342": {
       "fullName": "stablyai/orca",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 115802
-        },
         {
           "capturedAt": "2026-11-08T06:05:11.831Z",
           "stars": 118737
@@ -21072,6 +20719,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 169867
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 172579
         }
       ]
     },
@@ -21084,26 +20735,9 @@
         }
       ]
     },
-    "1184996128": {
-      "fullName": "silverstein/minutes",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 1589
-        }
-      ]
-    },
     "1185590488": {
       "fullName": "rohitg00/ai-engineering-from-scratch",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 76902
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 76991
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 77033
@@ -21367,6 +21001,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 82841
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 82950
         }
       ]
     },
@@ -21445,14 +21083,6 @@
     "1193909050": {
       "fullName": "herdrdev/herdr",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 48159
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 48284
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 48353
@@ -21716,6 +21346,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 55007
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 55128
         }
       ]
     },
@@ -21744,14 +21378,6 @@
     "1197021090": {
       "fullName": "ultraworkers/claw-code",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 194961
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 194949
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 194947
@@ -22015,6 +21641,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 194639
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 194628
         }
       ]
     },
@@ -22052,6 +21682,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 138222
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 138672
         }
       ]
     },
@@ -22067,14 +21701,6 @@
     "1200597263": {
       "fullName": "Graphify-Labs/graphify",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 142569
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 142886
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 143123
@@ -22338,6 +21964,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 159152
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 159515
         }
       ]
     },
@@ -22472,14 +22102,6 @@
     "1209966933": {
       "fullName": "morluto/rea",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 431904
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 433893
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 435371
@@ -22719,6 +22341,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 494872
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 495693
         }
       ]
     },
@@ -22734,14 +22360,6 @@
     "1211139949": {
       "fullName": "tt-a1i/archify",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 93588
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 93813
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 93974
@@ -23005,6 +22623,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 106970
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 107429
         }
       ]
     },
@@ -23066,6 +22688,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 19602
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 19607
         }
       ]
     },
@@ -23181,6 +22807,15 @@
         }
       ]
     },
+    "1232392591": {
+      "fullName": "webstonehq/tuxedo",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 1923
+        }
+      ]
+    },
     "1233956613": {
       "fullName": "ffroliva/gflow-cli",
       "snapshots": [
@@ -23246,14 +22881,6 @@
     "1238120057": {
       "fullName": "ayghri/i-have-adhd",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 60115
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 60204
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 60263
@@ -23465,6 +23092,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 65821
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 65972
         }
       ]
     },
@@ -23619,14 +23250,6 @@
     "1266797999": {
       "fullName": "DietrichGebert/ponytail",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 184717
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 185144
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 185390
@@ -23890,6 +23513,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 207950
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 208507
         }
       ]
     },
@@ -23945,10 +23572,6 @@
     "1276238183": {
       "fullName": "umputun/agterm",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 726
-        },
         {
           "capturedAt": "2026-11-06T19:26:49.385Z",
           "stars": 728
@@ -24084,15 +23707,6 @@
         }
       ]
     },
-    "1291896819": {
-      "fullName": "poco-ai/Agentero",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 1082
-        }
-      ]
-    },
     "1296111192": {
       "fullName": "feigeCode/navop",
       "snapshots": [
@@ -24132,10 +23746,6 @@
     "1303258850": {
       "fullName": "kirodotdev/KiroCrew",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 4792
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 4808
@@ -24676,6 +24286,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 1512
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 1522
         }
       ]
     },
@@ -24791,6 +24405,15 @@
         }
       ]
     },
+    "1377811021": {
+      "fullName": "3zwr1/AMD-NR---OptiScaler",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 1186
+        }
+      ]
+    },
     "1377952273": {
       "fullName": "sheprd-labs/sheprd",
       "snapshots": [
@@ -24858,14 +24481,6 @@
     "1385896447": {
       "fullName": "Ebony-Vinyl/dsh-our-free-model",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 61244
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 62227
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 62826
@@ -25125,6 +24740,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 96499
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 96831
         }
       ]
     },
@@ -25200,6 +24819,10 @@
         {
           "capturedAt": "2026-12-06T07:38:30.551Z",
           "stars": 83217
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 84008
         }
       ]
     },
@@ -25278,43 +24901,9 @@
         }
       ]
     },
-    "1407950271": {
-      "fullName": "openai/math",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 17339
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 17346
-        }
-      ]
-    },
-    "1407951147": {
-      "fullName": "google-research/harness2",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 22716
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 22805
-        }
-      ]
-    },
     "1408285582": {
       "fullName": "storytold/gridcraft",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 7171
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 7197
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 7218
@@ -25329,14 +24918,6 @@
       "fullName": "storytold/cadcraft",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 7660
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 7695
-        },
-        {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 7721
         },
@@ -25349,14 +24930,6 @@
     "1408489772": {
       "fullName": "storytold/wordcraft",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 17325
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 17388
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 17423
@@ -25379,14 +24952,6 @@
     "1409246014": {
       "fullName": "tangency-labs/solidcraft",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 13802
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 14097
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 14272
@@ -25438,14 +25003,6 @@
     "1410124849": {
       "fullName": "wheresryan22/anatomy",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 24995
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 25199
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 25342
@@ -25544,14 +25101,6 @@
       "fullName": "seedds/nxnative",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 12261
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 12440
-        },
-        {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 12640
         },
@@ -25624,14 +25173,6 @@
     "1417456983": {
       "fullName": "HeyPuter/everything",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 7196
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 7258
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 7356
@@ -25707,24 +25248,6 @@
         }
       ]
     },
-    "1418930230": {
-      "fullName": "kota-zo/myspoti",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 1408
-        }
-      ]
-    },
-    "1420751050": {
-      "fullName": "feder-cr/git-ai",
-      "snapshots": [
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 1021
-        }
-      ]
-    },
     "1421473933": {
       "fullName": "reacher-z/Awesome-REA",
       "snapshots": [
@@ -25762,14 +25285,6 @@
     "1421825221": {
       "fullName": "deepseek-ai/DeepInfer",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 25411
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 25461
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 25501
@@ -25941,14 +25456,6 @@
       "fullName": "Gathin23/cleanyourtv",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 52169
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 52552
-        },
-        {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 52813
         },
@@ -26111,14 +25618,6 @@
       "fullName": "Zagitta/gpu-unlock",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 16767
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 17140
-        },
-        {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 17339
         },
@@ -26231,14 +25730,6 @@
     "1424183124": {
       "fullName": "xiaoyang111222/cn-math-taxonomy",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 6654
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 6755
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 6811
@@ -26502,6 +25993,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 10626
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 10779
         }
       ]
     },
@@ -26526,14 +26021,6 @@
     "1426780056": {
       "fullName": "pengchujin/aerial-tv",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 9716
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 9951
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 10122
@@ -26718,10 +26205,6 @@
     "1428347546": {
       "fullName": "l0ng-ai/openidea",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 6359
-        },
         {
           "capturedAt": "2026-11-06T19:26:49.385Z",
           "stars": 7407
@@ -27029,14 +26512,6 @@
     "1432967563": {
       "fullName": "ccch1mneyyy/dsh-Go",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 10196
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 11338
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 12001
@@ -27566,6 +27041,10 @@
         {
           "capturedAt": "2026-11-28T20:08:18.138Z",
           "stars": 19233
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 23266
         }
       ]
     },
@@ -27904,14 +27383,6 @@
     "1438623288": {
       "fullName": "heydamir/unslop",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 8920
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 9654
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 10085
@@ -28357,14 +27828,6 @@
       "fullName": "deepseek-ai/dsh-superagent-prototype",
       "snapshots": [
         {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 18898
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 19412
-        },
-        {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 19774
         },
@@ -28766,14 +28229,6 @@
     "1440956372": {
       "fullName": "storytold/craft-anything",
       "snapshots": [
-        {
-          "capturedAt": "2026-11-05T06:50:43.137Z",
-          "stars": 12945
-        },
-        {
-          "capturedAt": "2026-11-05T19:58:58.651Z",
-          "stars": 14647
-        },
         {
           "capturedAt": "2026-11-06T06:52:01.206Z",
           "stars": 15893
@@ -29598,6 +29053,15 @@
         }
       ]
     },
+    "1445999531": {
+      "fullName": "anomalyco/opencode-rune",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 2639
+        }
+      ]
+    },
     "1446725818": {
       "fullName": "ZSeven-W/dsh-game-studio",
       "snapshots": [
@@ -29974,6 +29438,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6485
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6517
         }
       ]
     },
@@ -30076,6 +29544,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6478
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 7341
         }
       ]
     },
@@ -30195,6 +29667,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 7061
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 7170
         }
       ]
     },
@@ -30268,6 +29744,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 7802
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 7883
         }
       ]
     },
@@ -30407,6 +29887,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 15712
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 15922
         }
       ]
     },
@@ -30456,6 +29940,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6860
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6983
         }
       ]
     },
@@ -30465,6 +29953,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 5749
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 5903
         }
       ]
     },
@@ -30495,6 +29987,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 9348
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 9779
         }
       ]
     },
@@ -30552,6 +30048,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6164
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6320
         }
       ]
     },
@@ -30684,6 +30184,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 7165
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 7218
         }
       ]
     },
@@ -30757,6 +30261,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 9049
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 9111
         }
       ]
     },
@@ -30770,6 +30278,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 5893
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6040
         }
       ]
     },
@@ -30889,6 +30401,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6884
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6989
         }
       ]
     },
@@ -30947,6 +30463,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6495
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6601
         }
       ]
     },
@@ -31021,6 +30541,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 7845
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 7938
         }
       ]
     },
@@ -31043,6 +30567,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 6593
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 6933
         }
       ]
     },
@@ -31092,6 +30620,10 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 16064
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 17386
         }
       ]
     },
@@ -31121,6 +30653,19 @@
         {
           "capturedAt": "2026-12-10T03:07:06.902Z",
           "stars": 14332
+        },
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 15565
+        }
+      ]
+    },
+    "1486936754": {
+      "fullName": "onuncapca1973/patchmind-free-api-for-blender",
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-10T22:50:43.798Z",
+          "stars": 714
         }
       ]
     },
